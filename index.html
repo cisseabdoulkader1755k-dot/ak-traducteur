@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Traducteur</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/32786d8990.js" crossorigin="anonymous"></script>
+</head>
+<body>
+   <div class="app">
+    <div class="header"><span>Free Translator</span></div>
+    <div class="translate-block">
+      <div class="translate-header">
+        <div class="flag" id="flag1">
+            <div class="from">English</div>
+            <div class="from-flag">
+              <img
+                src="https://flagcdn.com/32x24/us.png"
+                srcset="https://flagcdn.com/32x24/us.png 32w,
+                https://flagcdn.com/48x36/us.png 48w"
+                alt="United-States">
+            </div>
+        </div>
+          <div>
+            <i class="fa-solid fa-arrow-right-arrow-left"></i>
+          </div>
+        <div class="flag" id="flag2">
+            <div class="to">Français</div>
+            <div class="to-flag">
+              <img
+                src="https://flagcdn.com/32x24/fr.png"
+                srcset="https://flagcdn.com/32x24/fr.png 32w,
+                https://flagcdn.com/48x36/fr.png 48w"
+                alt="France">
+            </div>
+        </div>
+      </div>
+      <div class="main">
+         <div class="fromContainer">
+           <div class="from-language">
+            <textarea name="fromInput" class="from-input" autocorrect="off" spellcheck="false" autocapitalize="off"></textarea>
+            <div class="buttonContainer">
+              <button class="translate">Translate</button>
+            </div>
+        </div>
+        <ul class="from-ul">
+          <li><input name="search" class="search"></input></li>  
+        </ul>
+         </div>
+        
+        <div class="toContainer">
+          <div class="to-language">
+            <div class="icon">
+              <i class="fa-solid fa-copy"></i>
+              <i class="fa-solid fa-volume-high"></i>
+            </div>
+            <div class="translation"></div>
+         </div>
+         <ul class="to-ul">
+          <li><input name="search" class="search"></input></li>
+         </ul>
+        </div>
+         
+      </div>
+    </div>
+   </div>
+   <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+   <script type="module" src="index.js"></script>
+</body>
+</html>
